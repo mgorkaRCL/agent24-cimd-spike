@@ -1,0 +1,17 @@
+{
+  "client_id": "https://mgorkarcl.github.io/agent24-cimd-spike/client.json",
+  "client_name": "AGENT-24 S1 spike (local dev)",
+  "client_uri": "https://mgorkarcl.github.io/",
+  "redirect_uris": [
+    "http://localhost:3000/connections/callback",
+    "https://mgorkarcl.github.io/agent24-cimd-spike/callback"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none"
+}
